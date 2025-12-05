@@ -1,0 +1,23 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  width: 100vw;
+  height: 100vh;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: wheat;
+}
+
+.learn-more-page {
+  /* display: none;   */
+  font-size: 25px;
+  background-color: black;
+  color: wheat;
+  border: 1px solid wheat;
+  max-width: 800px;
+  margin: 0 auto;
+  min-height: 100vh;
+  padding: 20px 30px;
+}
